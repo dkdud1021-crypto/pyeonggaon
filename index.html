@@ -177,18 +177,18 @@ function dismiss(k){ try { localStorage.setItem(k, '1'); } catch(e) {} }
 var deferred = null;
 window.addEventListener('beforeinstallprompt', function(e){
   e.preventDefault(); deferred = e;
-  if (!standalone && !dismissed('pwa_install_x')) setTimeout(function(){ $('installBar').classList.remove('hidden'); }, 1500);
+  if (!standalone && !dismissed('pyeonggaon_install_x')) setTimeout(function(){ $('installBar').classList.remove('hidden'); }, 1500);
 });
 $('installBtn').onclick = function(){
   if (!deferred) return;
   deferred.prompt();
   deferred.userChoice.finally(function(){ deferred = null; $('installBar').classList.add('hidden'); });
 };
-$('installClose').onclick = function(){ $('installBar').classList.add('hidden'); dismiss('pwa_install_x'); };
+$('installClose').onclick = function(){ $('installBar').classList.add('hidden'); dismiss('pyeonggaon_install_x'); };
 window.addEventListener('appinstalled', function(){ $('installBar').classList.add('hidden'); });
 
-if (IOS && !standalone && !dismissed('pwa_ios_x')) setTimeout(function(){ $('iosBar').classList.remove('hidden'); }, 1800);
-$('iosClose').onclick = function(){ $('iosBar').classList.add('hidden'); dismiss('pwa_ios_x'); };
+if (IOS && !standalone && !dismissed('pyeonggaon_ios_x')) setTimeout(function(){ $('iosBar').classList.remove('hidden'); }, 1800);
+$('iosClose').onclick = function(){ $('iosBar').classList.add('hidden'); dismiss('pyeonggaon_ios_x'); };
 </script>
 </body>
 </html>
