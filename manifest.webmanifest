@@ -1,15 +1,15 @@
 {
   "name": "평가온",
   "short_name": "평가온",
-  "description": "국립순천대학교 창업지원단 평가 관리 시스템",
+  "description": "평가 준비부터 결과 안내까지.",
   "lang": "ko",
-  "id": "/pyeonggaon/",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#eef0fb",
-  "theme_color": "#4f5bd5",
+  "background_color": "#FFF8EF",
+  "theme_color": "#FFC6AA",
   "icons": [
     {
       "src": "icon-192.png",

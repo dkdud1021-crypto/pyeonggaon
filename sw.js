@@ -1,5 +1,5 @@
 /* 평가온 · 앱 셸 캐시 (평가 데이터는 캐시하지 않음) */
-const CACHE = 'pyeonggaon-v1';
+const CACHE = 'pyeonggaon-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './favicon-32.png'];
 
 self.addEventListener('install', e => {
