@@ -3,7 +3,7 @@
   "short_name": "평가온",
   "description": "국립순천대학교 창업지원단 평가 관리 시스템",
   "lang": "ko",
-  "id": "./",
+  "id": "/pyeonggaon/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
